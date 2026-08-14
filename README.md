@@ -1,2 +1,3 @@
 # smart--garbage--management
-Smart Garbage Management System - Project Documentation and Video 
+## YouTube Video:
+https://youtu.be/rQMGk23kqvw?si=pc6SEqlCBtX_CMw3
